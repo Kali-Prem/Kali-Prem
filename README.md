@@ -41,6 +41,9 @@
   <img src="https://raw.githubusercontent.com/Kali-Prem/Kali-Prem/main/assets/neon-orange.svg" alt="Featured Projects" width="900" />
 </p>
 
+### 🎬 [OpenFilmora](https://github.com/Kali-Prem/OpenFilmora)
+A free, open-source Filmora-style video editor for Linux & Windows built with **Qt 6, FFmpeg & OpenCV** — featuring multi-track editing, 3D LUTs, 14 offline AI tools, and GPU-accelerated (VAAPI/NVENC/AMF) export with zero watermarks.
+
 ### 🩺 [DSA Doctor](https://dsadoctor.com) — [dsadoctor.com](https://dsadoctor.com)
 A platform for company-wise DSA coding interview questions, curated pattern roadmaps, LeetCode problem integration and the 7-step logic building framework for top tech product roles.
 
